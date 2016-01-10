@@ -5,8 +5,8 @@ In order to run our Java-based experiment software you'll need to:
 1. Install the [latest Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 2. Install [Ant](http://ant.apache.org), and optionally [Maven](http://maven.apache.org) to use the built-in Jetty webserver 
 3. [Download the foraging codebase](https://github.com/virtualcommons/foraging/archive/master.zip) or clone the git repository onto the server you wish to use to run the experiment. The foraging experiment server runs on Windows, Linux, or Mac
-4. [Configure the foraging experiment](Configuration)
-5. [Deploy the foraging experiment onto your server](Deployment)
+4. [Configure](Configuration) the experiment you'd like to run by copying your configuration files (`server.xml` and `round*.xml` files) into `src/main/resources/configuration`.  
+5. [Deploy the foraging experiment](Deployment) 
 
 ### Running the software
 After a successful deployment, there are three components to the foraging software that need to be run, in order:
