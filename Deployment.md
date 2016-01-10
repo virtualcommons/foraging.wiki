@@ -39,6 +39,7 @@ This step is optional and provides convenient access to a webserver. You can ins
 The foraging software consists of a set of jarfiles and JNLP files. There is a server jar, a client jar, and a facilitator jar. The server jar file needs to be executed to start the server, and the client and facilitator jars need to be deployed alongside Java WebStart (JNLP) files so that they can be run remotely. 
 
 Copy `build.properties.example` to `build.properties` and then edit `build.properties`. The following properties must be set properly for the software to function:
+
 1. `server.address` - the server name, set this to the IP address or domain name of the machine that will be running the experiment server and hosting the webserver. Due to Java's security model, the same machine must perform both these tasks.
 2. `web.dir` - an absolute path on the server's filesystem that specifies where you would like to deploy the foraging jars and JNLP files. Note that it must be accessible / mounted by the webserver. If you are using the builtin Maven Jetty web server, you can leave this at its default value
 3. `codebase.url` - the URL that maps to the above path. If you want to use foraging as the project name, you can get by with just setting the server.url and commenting this line out, since the build.xml that loads this properties file sets the codebase url to the server.url + /foraging by default.
