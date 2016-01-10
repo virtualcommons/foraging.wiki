@@ -22,7 +22,7 @@ If you don't have an existing webserver, the built-in Maven Jetty webserver is l
 ## Set up Ant
 Ant is needed to compile and deploy the foraging application.
 
-Instructions on [how to install Ant on a variety of operating systems can be found on their website](http://ant.apache.org/manual but the basic steps are to:
+Instructions on [how to install Ant on a variety of operating systems can be found on their website](http://ant.apache.org/manual) but the basic steps are to:
 
 1. download the binary distribution of Ant
 2. unpack it somewhere (and keep track of its location!). On Linux this might be `/opt/ant` or `/usr/local/ant` or `/usr/share/ant`, on Windows it is wherever you decide to install it. We recommend a location like `C:\tools\ant`
