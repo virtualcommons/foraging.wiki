@@ -11,10 +11,10 @@ In order to run our Java-based experiment software you'll need to:
 ### Running the software
 After a successful deployment, there are three components to the foraging software that need to be run, in order:
 
-#### using Java WebStart / JNLP
+#### Using Java WebStart / JNLP
 * Start the experiment server via `java -jar -server server.jar` or `ant server`
-* Start up one facilitator via Java WebStart by opening a browser to `http://example.com/foraging/facilitator.jnlp` where example.com should be replaced with your server machine's URL. The facilitator application is used by the person running the experiment to monitor and drive the experiment workflow.
-* Start up client applications on each and every client machine that will be participating in the experiment.  For example, our typical foraging experiments run with 10-20 participants, partitioned into groups of 5 so we start the client application on 10, 15, or 20 workstations, depending on how many participants are available. You can start up a client application via Java WebStart similar to the facilitator application by opening a browser to `http://example.com/foraging/` or by double clicking the saved `client.jnlp` file if you have already downloaded one from a previous run. You should see a general instructions / waiting room message on each client screen.
+* Start up one facilitator via Java WebStart by opening `http://example.com/foraging/facilitator.jnlp` in a browser, where `http://example.com` should be replaced with your server machine's URL. The facilitator application is used by the person running the experiment to monitor and drive the experiment, transitioning from one round to the next, deciding when to show instructions or other tasks.
+* Start the foraging client on each machine that will be participating in the experiment. Our typical foraging experiments run with 10-20 participants, partitioned into groups of 5, so we will typically start the client application on 10, 15, or 20 workstations, depending on how many participants are available. You can start up a client application via Java WebStart similar to the facilitator application by opening a browser to `http://example.com/foraging/` or by double clicking the saved `client.jnlp` file if you have already downloaded one from a previous run. You should see a general instructions / waiting room message on each client screen.
 
 After all clients and the facilitator have successfully connected to the server, return to the facilitator interface and click on the Round -> Show Instructions menu item to send the first round's instructions to each client interface.  You should see every connected client's interface change to display the instructions for the practice round.  If the images in those instructions don't display properly, there is a problem with the webserver / deployment configuration.
 
@@ -30,7 +30,6 @@ The raw data saved from the experiment is stored in a directory relative to wher
 
 
 ```
-#!bash
 % cp -rp experiment-data/* /data/foraging/raw
 % l /data/foraging/raw
 total 40
