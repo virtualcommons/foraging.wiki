@@ -44,6 +44,7 @@ configuration file.
 Round Parameter Key         | Type | Allowed Values | Description
 ----------------- | ---- | -------------- | -----------
 `chat-enabled`        | boolean | true / false | Enables or disables communication for the given round. If in round chat is enabled, this means that communication will be allowed during the round, otherwise it enables a dedicated chat round at the **beginning** of this round.
+`regrowth-rate`       | floating point number | 0 - 1 | Floating point number representing the regrowth rate of the resource. Regrowth depends on the `resource-generator` being used as well. By default the `resource-generator` is set to `"density-dependent"`, and the probability of regrowth in any given cell is given as `regrowth-rate * (number of neighboring cells with tokens / total number of neighboring cells)`.
 `chat-duration`       | positive integer | 0 - N | Duration of the communication round, in seconds. If in round chat is enabled, this parameter is unused.
 `chat-instructions` | cdata | templated text/html | Rudimentary HTML or text to be displayed during chat rounds.
 `practice-round` | boolean | true / false | Marks the given round as a practice round. Specialized practice round instructions will be shown. Participants are able to reset the resource distribution but do not receive any income from the tokens they collect.
