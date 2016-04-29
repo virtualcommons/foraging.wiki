@@ -43,6 +43,7 @@ configuration file.
 
 Round Parameter Key         | Type | Allowed Values | Description
 ----------------- | ---- | -------------- | -----------
+`duration`        | positive integer | 0 - N | Duration of this round, in seconds.
 `chat-enabled`        | boolean | true / false | Enables or disables communication for the given round. If in round chat is enabled, this means that communication will be allowed during the round, otherwise it enables a dedicated chat round at the **beginning** of this round.
 `regrowth-rate`       | floating point number | 0 < R <= 1.0 | Scaling factor applied to the probability of regrowth for every given empty cell in the resource environment. Regrowth depends on the `resource-generator` being used - by default the `resource-generator` is set to `"density-dependent"`, and the probability of regrowth in any given cell is given as `regrowth-rate * (number of neighboring cells with tokens / total number of neighboring cells)`.
 `chat-duration`       | positive integer | 0 - N | Duration of the communication round, in seconds. If in round chat is enabled, this parameter is unused.
