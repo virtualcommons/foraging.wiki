@@ -1,0 +1,1 @@
+Placeholder for biopac sync instructions to keep the BioPac timestamps synced up with the foraging software generated timestamps.
