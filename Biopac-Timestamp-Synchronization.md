@@ -1,7 +1,15 @@
 This step by step wiki explains how keep the BioPac timestamps synced up with the foraging software generated timestamps. 
 Part I covers how to synchronize the system clocks for both the biopac machine and the foraging client machine. Part II covers the AcqKnowledge - BioPac sync instructions. Before running an experiment yo should check that biopac machine and  foraging client machine clocks are synced and that you are following the AcqKnowledge - Biopac sync instructions up to the point where you should be recording (step 6).
 
+For Part I we used two machines running Windows 7. For part II we used AcqKnowledge 4.1.3 for Windows, along with a biopac MP150 connected to a TEL 100C module, a TEL 100M-C 4-CH Transmitter and a SS3A EDA.
+
 # Part I
+
+### Step 1:
+
+One of your machines will be running the game server while the other will be running the game client. Open Windows Command Line utility on both machines. 
+
+
 
 # Part II
 
