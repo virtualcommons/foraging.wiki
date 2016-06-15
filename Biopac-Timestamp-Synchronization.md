@@ -7,7 +7,7 @@ For Part I we used two machines running Windows 7. For part II we used AcqKnowle
 
 ### Step 1:
 
-One of your machines will be running the game server while the other will be running the game client. Open Windows Command Line utility on both machines. 
+One of your machines will be running the game server and the biopac software while the other will be running the game client. In the server, open Windows Command Line utility on the server and type 'ipconfig' to find the server ipv4 address. Dependi
 
 
 
