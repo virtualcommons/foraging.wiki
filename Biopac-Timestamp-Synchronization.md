@@ -6,7 +6,6 @@ For Part I we used two machines running Windows 7. For part II we used AcqKnowle
 <br>
 <br>
 <br>
-<br>
 
 # Part I
 
