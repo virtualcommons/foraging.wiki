@@ -3,13 +3,41 @@ Part I covers how to synchronize the system clocks for both the biopac machine a
 
 For Part I we used two machines running Windows 7. For part II we used AcqKnowledge 4.1.3 for Windows, along with a biopac MP150 connected to a TEL 100C module, a TEL 100M-C 4-CH Transmitter and a SS3A EDA.
 
+<br>
+<br>
+<br>
+<br>
+
 # Part I
 
 ### Step 1:
 
-One of your machines will be running the game server and the biopac software while the other will be running the game client. In the server, open Windows Command Line utility on the server and type 'ipconfig' to find the server ipv4 address. Dependi
+One of your machines will be running the game server and the biopac software while the other will be running the game client. On the server start Windows Command Line utility on the server and type 'ipconfig' to find the server ipv4 address. 
 
+![](http://i1082.photobucket.com/albums/j369/RamirezAmayaS/5_zpsow3huce0.png)
 
+### Step 2:
+
+On the client start Windows Command Line Utility as administrator by right clicking on 'cmd' and selecting 'Run as administrator' (admin privileges needed obviously).
+
+![](http://i1082.photobucket.com/albums/j369/RamirezAmayaS/1_zps2mm5dsgv.png)
+
+### Step 3:
+
+On the client command prompt enter the following command:
+
+~~~~
+NET TIME \\{server ip address} /YES
+~~~~
+
+You'll be prompted to confirm you want to sync the client clock with the server clock. 
+
+![](http://i1082.photobucket.com/albums/j369/RamirezAmayaS/4_zps2iik79c9.png)
+
+<br>
+<br>
+<br>
+<br>
 
 # Part II
 
