@@ -2,7 +2,7 @@
 In order to run Java WebStart applications you will need to add your experiment server address to the [Java Site Exception 
 List](https://www.java.com/en/download/faq/exception_sitelist.xml) for each client computer.
 
-1. Bring up the Java Control Panel ([Windows instructions](https://www.java.com/en/download/help/win_controlpanel.xml), [Mac instructions](https://www.java.com/en/download/help/mac_controlpanel.xml) and [Linux instructions](https://www.java.com/en/download/help/enable_console_linux.xml)
+1. Bring up the Java Control Panel ([Windows instructions](https://www.java.com/en/download/help/win_controlpanel.xml), [Mac instructions](https://www.java.com/en/download/help/mac_controlpanel.xml) and [Linux instructions])(https://www.java.com/en/download/help/enable_console_linux.xml)
 2. Click on the `Security` tab
 3. Click the `Edit Site List` towards the bottom right corner of the tab
 4. Click the `Add` button
