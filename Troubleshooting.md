@@ -1,0 +1,1 @@
+In order to run Java WebStart applications you will need to add your experiment server address to the [Java Site Exception List](https://www.java.com/en/download/faq/exception_sitelist.xml) for each client computer.
