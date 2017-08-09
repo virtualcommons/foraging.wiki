@@ -18,7 +18,7 @@ One of your machines will be running the game server and the biopac software whi
 
 On the client start Windows Command Line Utility as administrator by right clicking on 'cmd' and selecting 'Run as administrator' (admin privileges needed obviously).
 
-![](http://i1082.photobucket.com/albums/j369/RamirezAmayaS/1_zps2mm5dsgv.png)
+![](http://i.cubeupload.com/38WedR.png)
 
 ### Step 3:
 
@@ -30,7 +30,7 @@ NET TIME \\{server ip address} /YES
 
 You'll be prompted to confirm you want to sync the client clock with the server clock. 
 
-![](http://i1082.photobucket.com/albums/j369/RamirezAmayaS/4_zps2iik79c9.png)
+![](http://i.cubeupload.com/FIHLH7.png)
 
 <br>
 <br>
