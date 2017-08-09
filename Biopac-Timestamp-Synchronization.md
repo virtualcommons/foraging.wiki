@@ -43,31 +43,31 @@ You'll be prompted to confirm you want to sync the client clock with the server 
 
 Setup the biopac hardware and open AcqKnowledge.
 
-![](http://i1082.photobucket.com/albums/j369/RamirezAmayaS/sc_1_zpsqfbewsjv.png)
+![](http://i.cubeupload.com/xF4ZPT.png)
 
 ### Step 2:
 
 Go to "Setup Segment Labels" from the dropdown menu "M150" from the menu bar.
 
-![](http://i1082.photobucket.com/albums/j369/RamirezAmayaS/sc_2_zpsh6mrvbi7.png)
+![](http://i.cubeupload.com/6y8JzF.png)
 
 ### Step 3:
 
 Add a new segment label with label "timestamp" and be sure to check the time checkbox. No need to include date. If there were no preexisting segment labels, the recently created segment label should have index "1".
 
-![](http://i1082.photobucket.com/albums/j369/RamirezAmayaS/sc_3_zpsqcldenmr.png)
+![](http://i.cubeupload.com/0y79x9.png)
 
 ### Step 4:
 
 Go to "Setup Channels" from the dropdown menu "M150" from the menu bar.
 
-![](http://i1082.photobucket.com/albums/j369/RamirezAmayaS/sc_4_zpsfglg5sfd.png)
+![](http://i.cubeupload.com/aIkwib.png)
 
 ### Step 5:
 
 Setup your channel (in this example we used a 1000 sample per second sampling rate). In the "Label" field input the segment label index you added in step 3. Under normal conditions, this should be "1".
 
-![](http://i1082.photobucket.com/albums/j369/RamirezAmayaS/sc_5_zpsmdjpcq6s.png)
+![](http://i.cubeupload.com/Q2m1zf.png)
 
 ### Step 6:
 
