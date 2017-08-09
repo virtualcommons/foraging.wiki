@@ -73,67 +73,67 @@ Setup your channel (in this example we used a 1000 sample per second sampling ra
 
 Start a new EDA recording. In this example we recorded the incoming signal for approximately 4 seconds. 
 
-![](http://i1082.photobucket.com/albums/j369/RamirezAmayaS/sc_6_zpsd1rm8hzn.png)
+![](http://i.cubeupload.com/dIMZu7.png)
 
 ### Step 7:
 
 Go to the beggining of your recording. In the event bar (white horizontal space right above the EDA recording graph) you should see a small red marker for the start event. Right click on the marker and select "Edit event". 
 
-![](http://i1082.photobucket.com/albums/j369/RamirezAmayaS/sc_7_zpsllfwwyva.png)
+![](http://i.cubeupload.com/x4Cenr.png)
 
 ### Step 8:
 
 Select "Summarize in Journal" from the option panel.
 
-![](http://i1082.photobucket.com/albums/j369/RamirezAmayaS/sc_8_zpsathtgbhn.png)
+![](http://i.cubeupload.com/zS63VF.png)
 
 ### Step 9:
 
 You will be prompted to create a new journal. Click yes
 
-![](http://i1082.photobucket.com/albums/j369/RamirezAmayaS/sc_9_zpswb1r2kqt.png)
+![](http://i.cubeupload.com/KIcMcA.png)
 
 ### Step 10:
 
 Be sure to summarize all types of events.
 
-![](http://i1082.photobucket.com/albums/j369/RamirezAmayaS/sc_10_zps82yaomqf.png)
+![](http://i.cubeupload.com/3qIOlv.png)
 
 ### Step 11:
 
 A journal with the recording start timestamp will be displayed on the journal log on the bottom of your screen. Keep the journal log open.
 
-![](http://i1082.photobucket.com/albums/j369/RamirezAmayaS/sc_11_zpsppkhfwhv.png)
+![](http://i.cubeupload.com/FItSW4.png)
 
 ### Step 12:
 
 Go to "Horizontal Axis" from the dropdown menu from "Display" on the menu bar.
 
-![](http://i1082.photobucket.com/albums/j369/RamirezAmayaS/sc_12_zpscurlpnv2.png)
+![](http://i.cubeupload.com/ZFodR1.png)
 
 ### Step 13:
 
 On the "Horizontal Scaling" panel, select Time(HH:MM:SS) as format and input the timestamp displayed on the journal as first sample. The sample interval should match your channel sampling rate. 
 
-![](http://i1082.photobucket.com/albums/j369/RamirezAmayaS/sc_13_zpsfnhae9g7.png)
+![](http://i.cubeupload.com/3EATDX.png)
 
 ### Step 14:
 
 Notice the horizontal axis scale on the recording graph now displays day time. 
 
-![](http://i1082.photobucket.com/albums/j369/RamirezAmayaS/sc_14_zpsnatnvr9m.png)
+![](http://i.cubeupload.com/YJL6oS.png)
 
 ### Step 15:
 
 All set! To get a txt with the timestamps + EDA recordings save the file as a txt. On the "Write text file options" panel check the "Horizontal scale values" checkbox. In precision, input how many siginificant digits should be included in the text file fields. 
 
-![](http://i1082.photobucket.com/albums/j369/RamirezAmayaS/sc_16_zpsemywstdb.png)
+![](http://i.cubeupload.com/FjhYyh.png)
 
 ### Step 16:
 
 Your text file should look very similar to the example. The example text file contains 4,124 observations (timestamp + EDA) for our 1000 sample per second, ~4 second recording.  
 
-![](http://i1082.photobucket.com/albums/j369/RamirezAmayaS/sc_17_zpsnmxcsaes.png)
+![](http://i.cubeupload.com/6MYFF5.png)
 
 You can find the example text file on the following link:
 
