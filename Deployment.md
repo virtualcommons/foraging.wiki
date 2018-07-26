@@ -36,14 +36,17 @@ This step is optional and provides convenient access to a webserver. You can ins
 
 
 ## Prepare the foraging codebase for deployment
+### *NOTE*: WebStart has been officially deprecated and slated for removal in future releases of Java so deployment will be changing soon, see https://github.com/virtualcommons/foraging/issues/43
+
 The foraging software consists of a set of jarfiles and JNLP files. There is a server jar, a client jar, and a facilitator jar. The server jar file needs to be executed to start the server, and the client and facilitator jars need to be deployed alongside Java WebStart (JNLP) files so that they can be run remotely. 
 
 Copy `build.properties.example` to `build.properties` and then edit `build.properties`. The following properties must be set properly for the software to function:
 
-1. `server.address` - the server name, set this to the IP address or domain name of the machine that will be running the experiment server and hosting the webserver. Due to Java's security model, the same machine must perform both these tasks.
-2. `web.dir` - an absolute path on the server's filesystem that specifies where you would like to deploy the foraging jars and JNLP files. Note that it must be accessible / mounted by the webserver. If you are using the builtin Maven Jetty web server, you can leave this at its default value
-3. `codebase.url` - the URL that maps to the above path. If you want to use foraging as the project name, you can get by with just setting the server.url and commenting this line out, since the build.xml that loads this properties file sets the codebase url to the server.url + /foraging by default.
-4. `server.port` - the port you want the Java experiment server (located in server.jar) to listen on. This must be a free, unused port on your system and you will probably need to poke a hole in your firewall to allow traffic to go through. The experiment server is the Java server process handling all the various client requests like moving around, harvesting a resource, and, in general, executing the game logic. By default it is 16001, which is normally available
+1. `sesef.version` - this should typically be set to whatever value exists in build.properties.example or unset to use the default declared in the `build.xml` file. 
+2. `server.address` - the server name, set this to the IP address or domain name of the machine that will be running the experiment server and hosting the webserver. Due to Java's security model, the same machine must perform both these tasks.
+3. `web.dir` - an absolute path on the server's filesystem that specifies where you would like to deploy the foraging jars and JNLP files. Note that it must be accessible / mounted by the webserver. If you are using the builtin Maven Jetty web server, you can leave this at its default value
+4. `codebase.url` - the URL that maps to the above path. If you want to use foraging as the project name, you can get by with just setting the server.url and commenting this line out, since the build.xml that loads this properties file sets the codebase url to the server.url + /foraging by default.
+5. `server.port` - the port you want the Java experiment server (located in server.jar) to listen on. This must be a free, unused port on your system and you will probably need to poke a hole in your firewall to allow traffic to go through. The experiment server is the Java server process handling all the various client requests like moving around, harvesting a resource, and, in general, executing the game logic. By default it is 16001, which is normally available
 
 After editing the build.properties file and saving it, you can run `ant help` to see if the deployment values are sane. After you've made sure that files will be copied into the right place, execute `ant deploy` and everything should get copied over to the right places.
 
