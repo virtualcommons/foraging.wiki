@@ -1,10 +1,10 @@
 # Experiment Data
 
-The foraging server is a one-shot server process that should be restarted for each experiment run. Each time the foraging server is run it will generate a collection of raw data files in the `experiment-data` directory, relative to where the experiment's server process was run on the filesystem (for a typical installation this is the root of the codebase you've downloaded). The raw data files themselves are stored in directories following a `month-day-year/time-of-experiment-run` format, e.g., `foraging/experiment-data/02-16-2018/13.47.14/round-3.save`
+The foraging server is a one-shot server process that should be restarted for each experiment run. Each time the foraging server is run it will generate a collection of raw data files in the `experiment-data` directory - each raw data file corresponds to a given round in the experiment. These files are stored relative to the experiment's server process, for a typical installation this is the root of the downloaded foraging codebase. The raw data files are stored in directories following a `month-day-year/time-of-experiment-run` format, e.g., `foraging/experiment-data/02-16-2018/13.47.14/round-3.save`
 
 ## Raw Data
 
-The raw data comes in two forms, a serialized `.save` file, and an equivalent XStream XML file (NOTE: XStream support may go away soon due to deprecated security / serialization issues). The serialized `.save` file uses Java's native serialization format to persist two Java objects: the `RoundConfiguration` representing the configuration parameters for the given experiment, and a `ServerDataModel` that contains all other experiment data, namely a `List<PersistableEvent>` that represents all participant actions within the game and the mapping of participants to their randomized groups.
+The raw data comes in two forms, serialized `.save` files, and an equivalent XStream XML file for sanity checking (NOTE: XStream support may go away soon due to deprecated security / serialization issues). The serialized `.save` file uses Java's native serialization format to persist two Java objects: the `RoundConfiguration` representing the configuration parameters for the given experiment, and a `ServerDataModel` that contains all other experiment data, namely a `List<PersistableEvent>` that represents all participant actions within the game and the mapping between participants and their randomized groups.
 
 ## Processing Data
 
@@ -31,3 +31,5 @@ drwxrwx---  5 user user 4096 2010-04-15 14:25 04-15-2010/
 % rsync -avzP /data/foraging/raw --exclude "*.save" --exclude "*.xml" /data/foraging/processed # copy all the generated CSV text files into the /data/foraging/processed directory
 % tar zcvf processed-data.tar.gz /data/foraging/processed # create a tarball of all the data files to be analyzed by intrepid data analysts
 ```
+
+TODO: describe each converted savefile and statistics.
